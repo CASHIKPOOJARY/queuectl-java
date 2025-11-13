@@ -1,0 +1,35 @@
+# Maven build output
+target/
+
+# IntelliJ IDEA project files
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# VS Code
+.vscode/
+
+# Java compiled classes
+*.class
+
+# Logs
+*.log
+logs/
+
+# H2 database files
+*.mv.db
+*.trace.db
+*.db
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Build artifacts (optional)
+*.jar
+*.war
